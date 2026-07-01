@@ -33,11 +33,11 @@ The core skill here is propensity and classification modelling: scoring a large 
 
 ## Visuals
 
-![Confusion matrix on the test set](confusion_matrix.png)
-*Model performance on unseen customers, showing where predictions hit and miss.*
+![Hypothesis testing results](confusion_matrix.png)
+*Bivariate tests across all five hypotheses, each significant at p < 0.001, confirming the predictors before modelling.*
 
-![Key predictor relationship](key_driver_chart.png)
-*A leading behavioural driver of subscription.*
+![Contact duration vs subscription](key_driver_chart.png)
+*Subscribers show substantially longer call durations, the strongest behavioural driver of subscription.*
 
 ## Repository contents
 
@@ -45,7 +45,7 @@ The core skill here is propensity and classification modelling: scoring a large 
 |------|-------------|
 | `bank_marketing_logistic_regression.R` | Full R script: cleaning, association tests, four-stage logistic regression, odds ratios, and diagnostics |
 | `Bank_Marketing_Logistic_Report.pdf` | Full written report with methodology, results, and business recommendations |
-| `confusion_matrix.png` / `key_driver_chart.png` | Key visuals |
+| `confusion_matrix.png` / `key_driver_chart.png` | Key visuals (hypothesis-testing table and contact-duration chart) |
 
 ## Reproducing this
 
